@@ -29,6 +29,7 @@
 [LibraryClasses]
   BaseLib
   DebugLib
+  OrderedCollectionLib
   PcdLib
   QemuFwCfgS3Lib
   UefiBootServicesTableLib
